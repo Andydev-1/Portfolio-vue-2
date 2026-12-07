@@ -113,13 +113,13 @@
       </nav>
       <!---Hero section-->
       <div
-        class="flex flex-col md:flex-row gap-8 md:gap-36 transition-colors duration-300"
+        class="flex flex-col md:flex-row gap-8 md:gap-36 transition-colors duration-300 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8"
       >
-        <div
-          class="md:w-70 h-80 bg-sky-900 pt-6 pl-8 md:mt-25 mt-10 rounded-3xl md:rounded-full"
-        >
-          <img src="@/assets/img/face.png" class="w-55 ml-4 md:ml-0" />
-          <div class="flex mt-5 ml-5 md:ml-3 gap-1">
+      <div
+  class="md:w-70 h-80 bg-sky-900 pt-6 pl-0 md:pl-8 md:mt-25 mt-10 rounded-3xl md:rounded-full flex flex-col items-center md:items-start"
+>
+          <img src="@/assets/img/face.png" class="w-55 md:ml-0" />
+         <div class="flex mt-5 gap-1 justify-center md:justify-start">
             <div class="bg-neutral-800 w-12 h-12 rounded-full p-3.5">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
@@ -175,7 +175,7 @@
                 height="33"
                 viewBox="0 0 24 24"
               >
-                <g fill="currentColor">
+                <g fill="currentColor">S
                   <path
                     fill-rule="evenodd"
                     d="M12 4a8 8 0 0 0-6.895 12.06l.569.718l-.697 2.359l2.32-.648l.379.243A8 8 0 1 0 12 4M2 12C2 6.477 6.477 2 12 2s10 4.477 10 10s-4.477 10-10 10a9.96 9.96 0 0 1-5.016-1.347l-4.948 1.382l1.426-4.829l-.006-.007l-.033-.055A9.96 9.96 0 0 1 2 12"
@@ -195,7 +195,7 @@
           >
             Ikpa Andrew
           </h1>
-          <p class="text-center md:text-center">freelance web developer</p>
+          <p class="text-center md:text-center">Aspiring Full-Stack web developer</p>
           <p class="text-center md:text-center">
             Say hi <a href="#" class="text-blue-300">ikpaandrew057@gmail.com</a>
           </p>

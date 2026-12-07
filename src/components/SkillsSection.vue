@@ -175,7 +175,7 @@ import { ref } from "vue";
 const frontendSkills = ref([
   { name: "HTML/CSS", level: 100 },
   { name: "JavaScript", level: 95 },
-  { name: "Vue.js", level: 85 },
+  { name: "Vue.js", level: 95 },
   { name: "React", level: 20 },
   { name: "Tailwind CSS", level: 95 },
   { name: "TypeScript", level: 60 },

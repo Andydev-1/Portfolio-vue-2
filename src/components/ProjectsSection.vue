@@ -306,9 +306,9 @@
 import { ref } from "vue";
 
 import project1 from "@/assets/img/project1.png";
-import project2 from "@/assets/img/project3.png";
-import project3 from "@/assets/img/project4.png";
-import project4 from "@/assets/img/project2.png";
+import project2 from "@/assets/img/project2.png";
+import project3 from "@/assets/img/project3.png";
+import project4 from "@/assets/img/project4.png";
 import project5 from "@/assets/img/project5.png";
 
 const completedProjects = ref([

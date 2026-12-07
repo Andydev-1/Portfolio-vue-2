@@ -1,6 +1,6 @@
 <template>
   <router-view />
-  <FloatingMenu />
+  <FloatingMenu v-if="$route.path !== '/'" />
 </template>
 
 <script setup>

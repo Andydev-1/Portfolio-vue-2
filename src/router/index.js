@@ -1,10 +1,10 @@
 import { createRouter, createWebHistory } from 'vue-router';
 import Blog from '../views/Blog.vue'
-import Home from '../views/home.vue'
+import AndrewsOS from '../views/AndrewsOS.vue'
 import Resume from '../views/Resume.vue'
 
 const routes = [
-    { path: '/', component: Home },
+    { path: '/', component: AndrewsOS },
     { path: '/blog', component: Blog },
     { path: '/resume', component: Resume },
 ];
